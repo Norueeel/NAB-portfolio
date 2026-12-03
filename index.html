@@ -436,26 +436,37 @@
                         </div>
                     </div>
                     <!-- 2. Video Introduction Card (Click-to-Play Google Drive Embed) -->
-                    <div class="mono-panel rounded-2xl p-3 sm:p-4 overflow-hidden">
-                        <div class="flex items-center justify-between px-1 pb-2.5 mb-3 border-b border-hairline">
-                            <span class="font-mono text-[10px] tracking-[0.2em] text-silver uppercase">MEDIA // VIDEO INTRO</span>
-                            <span class="font-mono text-[10px] text-white uppercase">CLICK TO PLAY</span>
+                    <div class="mono-panel rounded-2xl p-4 sm:p-5 overflow-hidden">
+                        <div class="flex items-center justify-between pb-3 mb-3 border-b border-hairline">
+                            <div class="flex items-center gap-2">
+                                <span class="w-1.5 h-1.5 rounded-full bg-white pulse-dot"></span>
+                                <span class="font-mono text-[10px] tracking-[0.2em] text-silver uppercase">MEDIA // VIDEO INTRO</span>
+                            </div>
+                            <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-white text-black font-bold uppercase">HD BRIEFING</span>
                         </div>
 
                         <div id="intro-embed-box" onclick="launchEmbedVideo()" class="relative rounded-xl overflow-hidden border border-hairline bg-black aspect-video cursor-pointer group">
                             <img
                                 src="Website%20Profile%20Photo/website-photo.png"
                                 alt="Noruel Alova Basa Video Introduction Preview"
-                                class="w-full h-full object-cover object-top opacity-40 grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500"
+                                class="w-full h-full object-cover object-top opacity-35 grayscale group-hover:opacity-55 group-hover:scale-105 transition-all duration-500"
                             >
-                            <div class="absolute inset-0 bg-black/55 flex flex-col items-center justify-center p-4 text-center">
-                                <div class="w-12 h-12 rounded-full bg-white text-black flex items-center justify-center shadow-2xl transition-transform duration-300 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent flex flex-col items-center justify-center p-4 text-center">
+                                <div class="w-12 h-12 rounded-full bg-white text-black flex items-center justify-center shadow-2xl border border-white transition-all duration-300 group-hover:scale-110 group-hover:bg-black group-hover:text-white">
                                     <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
                                 </div>
-                                <span class="mt-2.5 font-mono text-[11px] font-bold tracking-widest text-white uppercase">WATCH INTRODUCTION</span>
-                                <span class="mt-0.5 font-mono text-[9px] text-ash tracking-wider uppercase">EXECUTIVE BRIEFING</span>
+                                <span class="mt-3 font-mono text-xs font-bold tracking-[0.18em] text-white uppercase">PLAY EXECUTIVE INTRO</span>
+                                <span class="mt-1 font-mono text-[10px] text-ash tracking-wider">OPERATIONS • IT • COMPLIANCE • CREATIVE</span>
                             </div>
                         </div>
+
+                        <div class="mt-3 pt-3 border-t border-hairline flex items-center justify-between gap-2">
+                            <span class="font-mono text-[10px] text-silver uppercase">DIRECT STREAM</span>
+                            <a href="https://drive.google.com/file/d/1jn2m3vTrPxVvCpfzokI3KxEesMs5W6qk/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="font-mono text-[10px] text-white hover:text-silver underline uppercase flex items-center gap-1 transition-colors">
+                                <span>Open in Google Drive</span>
+                                <span>↗</span>
+                            </a>
+                    </div>
                     </div>
                     <div class="mono-panel rounded-2xl p-6">
                         <div class="flex items-center justify-between mb-4">
@@ -1308,7 +1319,7 @@ function launchEmbedVideo() {
             if (box) {
                 box.onclick = null;
                 box.classList.remove('cursor-pointer');
-                box.innerHTML = `<iframe src="https://drive.google.com/file/d/160Hw6mPKqL0rAIzua8v83KDWF2WnsycT/preview" title="Noruel Alova Basa Video Introduction" class="w-full h-full border-0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+                box.innerHTML = `<iframe src="https://drive.google.com/file/d/1jn2m3vTrPxVvCpfzokI3KxEesMs5W6qk/preview" title="Noruel Alova Basa Video Introduction" class="w-full h-full border-0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
             }
         }
 
